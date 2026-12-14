@@ -33,11 +33,12 @@
   <img height="165" src="https://streak-stats.demolab.com?user=HugoatBike&hide_border=true&background=000000&ring=FFFFFF&fire=BFBFBF&currStreakLabel=FFFFFF&sideLabels=D9D9D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8C8C8C&stroke=333333" alt="streak"/>
 </p>
 
-### 🎬 Mon calendrier de contributions en 3D
+### 🌩️ Une nuit au Bates Motel
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/HugoatBike/HugoatBike/main/profile-3d-contrib/profile-customize.svg" alt="calendrier de contributions en 3D"/>
+  <img src="psycho/bates-motel.svg" width="100%" alt="Calendrier de contributions : chaque fenêtre du Bates Motel est un jour de l'année"/>
 </p>
+<p align="center"><sub>Chaque fenêtre est une nuit de l'année : plus la lumière est forte, plus j'ai codé ce jour-là.</sub></p>
 
 <p align="center">
   <img src="assets/psycho-footer.svg" width="100%" alt="THE END"/>
