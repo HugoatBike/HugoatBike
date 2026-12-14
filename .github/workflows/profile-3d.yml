@@ -22,6 +22,23 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d-psycho.json
+      - name: Passer les couleurs des langages en gris
+        run: |
+          # Psycho est en noir et blanc : chaque couleur de langage devient un gris
+          python3 - <<'PY'
+          import re
+          p = 'profile-3d-contrib/profile-customize.svg'
+          s = open(p).read()
+          def gris(m):
+              h = m.group(1)
+              r, g, b = (int(h[i:i+2], 16) for i in (0, 2, 4))
+              v = round(0.299 * r + 0.587 * g + 0.114 * b)
+              v = max(v, 90)  # reste lisible sur fond noir
+              return '#%02x%02x%02x' % (v, v, v)
+          # seules les couleurs non grises sont touchées
+          s = re.sub(r'#([0-9a-fA-F]{6})\b', lambda m: m.group(0) if len({m.group(1)[i:i+2].lower() for i in (0, 2, 4)}) == 1 else gris(m), s)
+          open(p, 'w').write(s)
+          PY
       - name: Commit & Push
         run: |
           git config user.name github-actions
