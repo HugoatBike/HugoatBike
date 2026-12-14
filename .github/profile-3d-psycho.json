@@ -1,12 +1,12 @@
 {
   "type": "normal",
-  "backgroundColor": "#14181c",
-  "foregroundColor": "#d8e0e8",
-  "strongColor": "#ff8000",
-  "weakColor": "#99aabb",
-  "radarColor": "#40bcf4",
+  "backgroundColor": "#000000",
+  "foregroundColor": "#e6e6e6",
+  "strongColor": "#ffffff",
+  "weakColor": "#8c8c8c",
+  "radarColor": "#bfbfbf",
   "growingAnimation": true,
-  "contribColors": ["#2c3440", "#0b4d26", "#06803c", "#00b347", "#00e054"],
+  "contribColors": ["#1f1f1f", "#4d4d4d", "#808080", "#bfbfbf", "#ffffff"],
   "l10n": {
     "commit": "Commits",
     "repo": "Dépôts",
