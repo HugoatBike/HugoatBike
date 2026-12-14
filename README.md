@@ -13,6 +13,8 @@
   <img src="https://img.shields.io/github/followers/HugoatBike?style=flat-square&color=555555&label=Followers" alt="followers"/>
 </p>
 
+<p align="center"><img src="assets/film-strip.svg" width="100%" alt=""/></p>
+
 ### 🏨 Bates Motel · Chambres occupées
 
 | Chambre | Projet | Synopsis |
@@ -32,6 +34,8 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=HugoatBike&show_icons=true&hide_border=true&bg_color=000000&title_color=ffffff&icon_color=bfbfbf&text_color=d9d9d9&custom_title=Box-office%20de%20Hugoat" alt="stats"/>
   <img height="165" src="https://streak-stats.demolab.com?user=HugoatBike&hide_border=true&background=000000&ring=FFFFFF&fire=BFBFBF&currStreakLabel=FFFFFF&sideLabels=D9D9D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8C8C8C&stroke=333333" alt="streak"/>
 </p>
+
+<p align="center"><img src="assets/film-strip.svg" width="100%" alt=""/></p>
 
 ### 🌩️ Une nuit au Bates Motel
 
