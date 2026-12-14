@@ -1,0 +1,35 @@
+name: Allumer le Bates Motel
+
+on:
+  schedule:
+    - cron: "0 2 * * *"   # tous les jours vers 3 h (heure de Paris)
+  workflow_dispatch:       # bouton "Run workflow" dans l'onglet Actions
+  push:
+    branches: [main]
+    paths: [".github/scripts/bates-motel.mjs", ".github/workflows/bates-motel.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Dessiner le motel
+        run: node .github/scripts/bates-motel.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add psycho/bates-motel.svg
+          if git commit -m "Bates Motel mis à jour"; then
+            git push
+          fi
