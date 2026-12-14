@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=22&pause=1400&color=E6E6E6&center=true&vCenter=true&width=600&lines=Salut%2C+moi+c'est+Hugoat.;Cin%C3%A9phile+%26+d%C3%A9veloppeur.;Je+note+tous+mes+films+sur+Letterboxd.;%C2%AB+We+all+go+a+little+mad+sometimes.+%C2%BB" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=22&pause=1800&color=E6E6E6&center=true&vCenter=true&width=640&lines=%C2%AB+A+boy's+best+friend+is+his+mother.+%C2%BB;%C2%AB+We+all+go+a+little+mad+sometimes.+%C2%BB;%C2%AB+We're+all+in+our+private+traps.+%C2%BB;%C2%AB+She+wouldn't+even+harm+a+fly.+%C2%BB;%C2%AB+Twelve+cabins%2C+twelve+vacancies.+%C2%BB" alt="Typing SVG"/>
 </p>
 
 <p align="center">
