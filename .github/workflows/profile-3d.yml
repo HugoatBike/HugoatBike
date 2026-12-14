@@ -1,0 +1,32 @@
+name: Générer le calendrier 3D
+
+on:
+  schedule:
+    - cron: "0 2 * * *"   # tous les jours vers 3 h (heure de Paris)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/profile-3d-letterboxd.json", ".github/workflows/profile-3d.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-letterboxd.json
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add -A .
+          if git commit -m "Calendrier 3D mis à jour"; then
+            git push
+          fi

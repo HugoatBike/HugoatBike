@@ -1,0 +1,18 @@
+{
+  "type": "normal",
+  "backgroundColor": "#14181c",
+  "foregroundColor": "#d8e0e8",
+  "strongColor": "#ff8000",
+  "weakColor": "#99aabb",
+  "radarColor": "#40bcf4",
+  "growingAnimation": true,
+  "contribColors": ["#2c3440", "#0b4d26", "#06803c", "#00b347", "#00e054"],
+  "l10n": {
+    "commit": "Commits",
+    "repo": "Dépôts",
+    "review": "Reviews",
+    "pullreq": "Pull requests",
+    "issue": "Issues",
+    "contrib": "contributions"
+  }
+}

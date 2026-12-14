@@ -34,14 +34,10 @@
   <img height="165" src="https://streak-stats.demolab.com?user=HugoatBike&hide_border=true&background=14181C&ring=FF8000&fire=FF8000&currStreakLabel=FF8000&sideLabels=D8E0E8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=99AABB&stroke=2C3440" alt="streak"/>
 </p>
 
-### 🎬 Ma pellicule de contributions
+### 🎬 Mon calendrier de contributions en 3D
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HugoatBike/HugoatBike/output/pellicule-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HugoatBike/HugoatBike/output/pellicule.svg"/>
-    <img alt="serpent qui dévore les contributions" src="https://raw.githubusercontent.com/HugoatBike/HugoatBike/output/pellicule-dark.svg"/>
-  </picture>
+  <img src="https://raw.githubusercontent.com/HugoatBike/HugoatBike/main/profile-3d-contrib/profile-customize.svg" alt="calendrier de contributions en 3D"/>
 </p>
 
 <p align="center"><b>— THE END —</b></p>
