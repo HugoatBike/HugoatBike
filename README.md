@@ -21,6 +21,7 @@
 |:---:|---|---|
 | **1** | [**Letterboxd Stats**](https://github.com/HugoatBike/letterboxd-stats) | Appli PC et Android pour analyser son compte Letterboxd : stats, graphiques, recommandations, roue du Top 500, quiz ciné et récap de l'année |
 | **2** | [**F1Race**](https://github.com/HugoatBike/F1Race) | Jeu de course F1 |
+| **3** | [**Vidéoclub**](https://hugoatbike.github.io/videoclub/) | Mon portfolio en vidéoclub des années 90, en 3D : mes films rangés par note, mes jeux les plus joués et mes projets |
 
 ### 🎥 Équipe technique
 
